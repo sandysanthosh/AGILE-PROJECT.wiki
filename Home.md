@@ -21,46 +21,51 @@
 * ALM->To lock the defectn
 * opengrok->source code search
 
-have to study:
-clover configurator
-pentaho kettle
+### have to study:
+* clover configurator
+* pentaho kettle
 
 
 ->Svn
 ->data source conneting to database
 ->test in local
 
-:
-code checkout
-branch
-tag
+### code checkout:
+* branch
+* tag
 
 
-search for file 
+### search for file:
 
-ctrl + o->open
-ctrl + h->search
+* ctrl + o->open method
+* ctrl + h->search
+* ctrl + shift+ R -> search for file
+* ctrl + f1 -> help
+* ctrl + shift+ o -> auto-imports 
 
-team->sink with repository
-tem->commit
-compare with latest repostiory
-compare with revision
-replace with rep
+### team->sink with repository
+### team->commit->update to head
+### source->compare with local
+* compare with latest repostiory
+* compare with revision
+* replace with rep
 
-create patch
-apply patch
+patch to review the peer-code:
 
-degub->
+* create patch
+* apply patch
+
+degub
 
 # sprint->
 * sprint backlog
-* sprint inprogress
+* sprint Inprogress
 * sprint testing
-* sprint inUAT
+* sprint in UAT
 
-1.read uatand 
+1.read whether it is feasible or not
 2.ask for requirment clarification
-3. dout
+3.dout or ask for requ change
 4.time required to build an appliiation
 5.BA approval -> screenshot and UTC and impacted File
 6.fixing the existing Issue
