@@ -1,25 +1,25 @@
-Welcome to the AGILE-PROJECT wiki!
+# Welcome to the AGILE-PROJECT wiki!
 
 
 `svn-build tool
-jira-tracking tool
-bamboo and ant-deployment tool ->artifacts -> war
-agile-methodology
-wiki-page-query tracking
-sql-developer-er-diagram(filename.dmd)
-TOad-query check and update
-SoapUI->web service testing testing(ProxySetting Checker)(wsdl file)
-websphere->server
-putty->to run kron shell (KSH)
-SonarQube->Code quality code
-artifactc->downlaod the EAR
+* jira-tracking tool
+* bamboo and ant-deployment tool ->artifacts -> war
+* agile-methodology
+* wiki-page-query tracking
+* sql-developer-er-diagram(filename.dmd)
+* Toad-query check and update
+* SoapUI->web service testing testing(ProxySetting Checker)(wsdl file)
+* websphere->server
+* putty->to run kron shell (KSH)
+* SonarQube->Code quality code
+* artifactc->downlaod the EAR
 
 
-websos->To restart the server
-plan well->To lock your hours in client side
-FileZille->upload big file more than 50 mb
-ALM->To lock the defectn
-opengrok->source code search
+* websos->To restart the server
+* plan well->To lock your hours in client side
+* FileZille->upload big file more than 50 mb
+* ALM->To lock the defectn
+* opengrok->source code search
 
 have to study:
 clover configurator
@@ -52,132 +52,135 @@ apply patch
 
 degub->
 
-sprint->
-sprint backlog
-sprint inprocgress
-sprint testing
-sprint inUAT
+# sprint->
+* sprint backlog
+* sprint inprogress
+* sprint testing
+* sprint inUAT
 
 1.read uatand 
 2.ask for requirment clarification
-3.dout
-4.time required to build an applciation
+3. dout
+4.time required to build an appliiation
 5.BA approval -> screenshot and UTC and impacted File
 6.fixing the existing Issue
 6.In testing
 
-daily Standup call
-retrospective call
+* daily Standup call
+* retrospective call
 
-1sp=15 hours
+* 1sp=15 hours
 
-region
-->local
-->systest1
-->systest2
-->produ
+**region or environment:**
+-* >local
+* ->systest1
+* ->systest2
+* ->produ
 
-sprint15-sprint26
+sprint15 - sprint26
 
-create sub tasks
-build team
-construction 
-unit testing
-->team->synchronize with repostiory
+* create sub tasks
+* build team
+* construction 
+* unit testing
+
+->### team->synchronize with repostiory
 
 check the query in local
 
-DATA BASE CHANGE REQUEST(DBCR):
-Er-Diagram
+### DATA BASE CHANGE REQUEST(DBCR):
 
-wiki-page:
-create the query
+* Er-Diagram
 
-Deploy:
-online
-batch
-therapymonitorservice(tms)
-etl change
-ch change
+### wiki-page:
 
-DBCR needed
-DBI needed
+* create the query
 
+### Deploy:
 
+* online
+* batch
+* therapymonitorservice(tms)
+* etl change
+* ch change
 
-deploy in ant:
+* DBCR needed
+* DBI needed
+
+### deploy in ant:
 
 online_build.xml
 
-1->create the path location
-2->ant -f online_build.xml
-user name:skumargi
-Password:santhos1234567
-3->sprint16
-4->date
-5->time
-6->version->00
-7->region->systest
-8->s1
+* 1->create the path location
+* 2->ant -f online_build.xml
+* user name:skumargi
+* Password: santhos1234567
+* 3->sprint16
+* 4->date
+* 5->time
+* 6->version->00
+* 7->region->systest
+* 8->s1
 
-branch 
-tag
+* branch 
+* tag
 
 
-websos:
+### websos:
 ->85-DTN-13C-WAS-SCM-SIT-1A
 
-ready to develpoment:
+### ready to develpoment:
 ->upgrade development
 
-restart request:
+### restart request:
 ->restart request the server
 
-after deploy:
+### after deploy:
 ->mail to QA TEAM
 
-Toad for oracle:
-->Explain plain
-   explain the query
+### Toad for oracle:
+* ->Explain plain
+*    explain the query
 
 
-sprint Planning call
-sprint sheet with estimated time
-daily standup call with product owner
-retrospective call
-build to prodcution handover call through webex
+* sprint Planning call
+* sprint sheet with estimated time
+* daily stand-up call with product owner
+* retrospective call
+* build to production handover call through web-ex
 
-production day
+### production day:
 
-afte 21 days of build and unit testing
-QA testing
+* afte 21 days of build and unit testing
+* QA testing
 
-Defect:
-->check wether it is a Existing Issue
-->impacted due to the particular Ticket
-->issue in ALM()
+### Defect:
+*->check whether it is a Existing Issue
+* ->impacted due to the particular Ticket
+* ->issue in ALM()
 
 
-unit-testing:
-->Screenshot with scenario
-->Unit Testing scenario
+### unit-testing:
+* ->Screenshot with scenario
+* ->Unit Testing scenario
 
-Construction:
-->after commiting
-->impacted file(patinet.jsp or patinet.java)
-->test in the local
-->
+### Construction:
+* ->after commiting
+* ->impacted file(patinet.jsp or patinet.java)
+* ->test in the local
 
-File:
-->java->pojo class
-->Bo->dao
-->Dao->databse connection and query -> query
+### File:
+* ->java-> getter and setters (pojo class)
+* ->Bo->business validations
+* ->Dao->database connection and query -> query
 ->Jsp-><%=(patinet.patid)%>->html,css,jsp
 <% java %>
 
+### * jsp get input-> using id -> <input type="text" name ="patient">
+### * jsp display-> using id -><%=(patient.patid)%>
 
-httpsession
-filter
+* httpsession
+* filter
 
 jsp:
 <%=....%>
@@ -198,12 +201,18 @@ servlet:
 ->debug
 ->
 
-ctrl+ L->line no
-ctrl+shift+f  -> format the line
-ctrl+shift+h -> call hierarchy
-ctrl+shift+f -> format cell
-ctrl + d -> delete line
-f4 -> type hierarchy
+### shortcuts:
+
+* ctrl+ L->line no
+* ctrl+shift+f  -> format the line
+* ctrl+shift+h -> call hierarchy
+* ctrl+shift+g -> call where method used
+* ctrl + d -> delete line
+* f4 -> type hierarchy
+
+### debug:
+* f6 -> next method 
+* f6 -> skip debug
 
 
 add the comment <!--start 6633--1!>jsp
